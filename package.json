@@ -1,0 +1,28 @@
+{
+  "name": "simple-ioc-framework",
+  "version": "1.0.0",
+  "description": "一个基于NestJS IOC原理的简易依赖注入框架",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/demo/main.js",
+    "dev": "ts-node src/demo/main.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ioc",
+    "dependency-injection",
+    "nestjs",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "reflect-metadata": "^0.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
