@@ -14,18 +14,9 @@ export function Injectable(
     // 标记类为可注入
     Reflect.defineMetadata(
       METADATA_KEYS.INJECTABLE,
-      true,
+      token || target,
       target
     );
-
-    // 如果提供了token，则存储token信息
-    if (token) {
-      Reflect.defineMetadata(
-        METADATA_KEYS.INJECTABLE,
-        token,
-        target
-      );
-    }
 
     return target;
   };
